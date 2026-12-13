@@ -1,0 +1,40 @@
+
+body {
+    background-color: lightblue;
+    font-family: Arial;
+    margin: 30px;
+}
+
+h1 {
+    color: darkblue;
+    font-size: 35px;
+}
+
+h2 {
+    color: darkblue;
+}
+
+h3 {
+    color: darkred;
+}
+
+p {
+    font-size: 16px;
+    color: black;
+}
+
+a {
+    background-color: lightgray;
+    color: black;
+    text-decoration: none;
+    font-family: Georgia;
+    font-size: 20px;
+    padding: 8px;
+    border-radius: 20px;
+}
+
+img {
+    border: 6px solid white;
+    border-radius: 20px;
+    margin: 15px;
+}
